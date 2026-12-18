@@ -36,58 +36,61 @@ The dataset contains customer and sales-related information, including:
 
 **Gender Distribution**
 
-![Gender Distribution](images/gender_distribution.png)
+![Gender Distribution](visualizations/gender_distribution.webp)
 
 **Sales by Gender**
 
-![Sales by Gender](images/sales_by_gender.png)
+![Sales by Gender](visualizations/sales_by_gender.webp)
 
 ### 2. Age Group Analysis
 
 **Age Group Distribution**
 
-![Age Group Analysis](images/age_group_analysis.png)
+![Age Group Analysis](visualizations/age_group_distribution.png)
 
 **Age Group by Gender**
 
-![Age Group by Gender](images/age_group_by_gender.png)
+![Age Group by Gender](visualizations/age_group_by_gender.webp)
+
+**Sales Amount by Age Group**
+
+![Sales Amount by Age Group](visualizations/sales_amount_by_age_group.png)
 
 ### 3. Marital Status Analysis
 
 **Marital Status Distribution**
 
-![Marital Status](images/marital_status.png)
+![Marital Status](visualizations/marital_status_distribution.webp)
 
 **Marital Status by Gender**
 
-![Marital Status by Gender](images/marital_status_by_gender.png)
+![Marital Status by Gender](visualizations/marital_status_by_gender.png)
 
 ### 4. Occupation Analysis
 
 **Customer Distribution by Occupation**
 
-![Occupation Analysis](images/occupation_analysis.png)
+![Occupation Analysis](visualizations/occupation_distribution.webp)
 
 **Sales by Occupation**
 
-![Occupation Sales](images/occupation_sales.png)
+![Occupation Sales](visualizations/sales_by_occupation.webp)
 
 ### 5. State-wise Analysis
 
 **Orders by State**
 
-![Orders by State](images/orders_by_state.png)
+![Orders by State](visualizations/orders_by_state.png)
 
 ### 6. Product Category Analysis
 
-**Product Category Distribution**
+**Product Category Analysis**
 
-![Product Category](images/product_category.png)
+![Product Category](visualizations/product_category_analysis.png)
 
-**Orders by Product Category**
+**Product Category vs Orders**
 
-![Product Category Orders](images/product_category_orders.png)
-
+![Product Category Orders](visualizations/product_category_vs_orders.png)
 ## Key Findings
 - Female customers account for a larger share of buyers and purchasing amounts in the analysis.
 - Customers in the 26–35 age group represent a major buyer segment.
