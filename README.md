@@ -1,2 +1,146 @@
-# diwali-sales-data-analysis
-Exploratory Data Analysis of Diwali sales data using Python, Pandas, NumPy, Matplotlib and Seaborn.
+# Diwali Sales Data Analysis
+
+## Project Overview
+This project focuses on Exploratory Data Analysis (EDA) of Diwali sales data using Python. The objective is to understand customer purchasing behaviour, identify popular product categories, and analyze sales patterns across different customer segments.
+
+## Tools & Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Google Colab / Jupyter Notebook
+
+## Dataset
+The dataset contains customer and sales-related information, including:
+- User ID and Customer Name
+- Gender and Age
+- Marital Status
+- State and Zone
+- Occupation
+- Product Category
+- Number of Orders
+- Purchase Amount
+
+## Project Workflow
+1. Imported the required Python libraries.
+2. Loaded and explored the dataset.
+3. Checked missing values and removed unnecessary columns.
+4. Cleaned the dataset and handled data types.
+5. Performed exploratory data analysis.
+6. Created visualizations to identify customer and sales trends.
+
+## Key Analysis & Data Visualizations
+
+### 1. Gender Analysis
+
+**Gender Distribution**
+
+![Gender Distribution](images/gender_distribution.png)
+
+**Sales by Gender**
+
+![Sales by Gender](images/sales_by_gender.png)
+
+### 2. Age Group Analysis
+
+**Age Group Distribution**
+
+![Age Group Analysis](images/age_group_analysis.png)
+
+**Age Group by Gender**
+
+![Age Group by Gender](images/age_group_by_gender.png)
+
+### 3. Marital Status Analysis
+
+**Marital Status Distribution**
+
+![Marital Status](images/marital_status.png)
+
+**Marital Status by Gender**
+
+![Marital Status by Gender](images/marital_status_by_gender.png)
+
+### 4. Occupation Analysis
+
+**Customer Distribution by Occupation**
+
+![Occupation Analysis](images/occupation_analysis.png)
+
+**Sales by Occupation**
+
+![Occupation Sales](images/occupation_sales.png)
+
+### 5. State-wise Analysis
+
+**Orders by State**
+
+![Orders by State](images/orders_by_state.png)
+
+### 6. Product Category Analysis
+
+**Product Category Distribution**
+
+![Product Category](images/product_category.png)
+
+**Orders by Product Category**
+
+![Product Category Orders](images/product_category_orders.png)
+
+## Key Findings
+- Female customers account for a larger share of buyers and purchasing amounts in the analysis.
+- Customers in the 26–35 age group represent a major buyer segment.
+- Uttar Pradesh, Maharashtra, and Karnataka are among the leading states by order volume.
+- IT, Healthcare, and Aviation are among the occupations highlighted in the analysis.
+- Food, Clothing, and Electronics are among the popular product categories.
+
+## Project Structure
+
+```text
+diwali-sales-data-analysis/
+│
+├── data/
+│   └── Diwali Sales Data.csv
+│
+├── notebooks/
+│   └── diwali_sales_analysis.ipynb
+│
+├── images/
+│   ├── gender_distribution.png
+│   ├── sales_by_gender.png
+│   ├── age_group_analysis.png
+│   ├── age_group_by_gender.png
+│   ├── marital_status.png
+│   ├── marital_status_by_gender.png
+│   ├── occupation_analysis.png
+│   ├── occupation_sales.png
+│   ├── orders_by_state.png
+│   ├── product_category.png
+│   └── product_category_orders.png
+│
+├── README.md
+├── requirements.txt
+└── .gitignore
+```
+
+## How to Run the Project
+
+1. Clone this repository.
+2. Install the required Python libraries:
+
+   `pip install -r requirements.txt`
+
+3. Open the Jupyter Notebook.
+4. Ensure the dataset is available in the correct folder.
+5. Run the notebook cells to reproduce the analysis.
+
+## Conclusion
+
+This project demonstrates the application of Python in data cleaning, exploratory data analysis, data visualization, and identifying customer purchasing patterns. It provides insights into customer demographics and purchasing behaviour during Diwali sales.
+
+## Author
+
+**Kanisha Sangar**
+
+
